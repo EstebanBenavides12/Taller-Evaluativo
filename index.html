@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peaje Popayán - El Tambo</title>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <div class="contenedor">
+    <header>
+      <img src="./imagenes/peaje.jpg" alt="Peaje Popayán - El Tambo" class="banner">
+    </header>
+
+    <div class="vehiculos">
+      <div class="vehiculo">
+        <button id="btnAuto" disabled>
+          <img src="./imagenes/skyline.jpg" alt="Automóvil">
+        </button>
+        <p>$5,000</p>
+      </div>
+      <div class="vehiculo">
+        <button id="btnBus" disabled>
+          <img src="./imagenes/bus.jpg" alt="Bus">
+        </button>
+        <p>$10,000</p>
+      </div>
+      <div class="vehiculo">
+        <button id="btnCamion" disabled>
+          <img src="./imagenes/Camion.jpg" alt="Camión">
+        </button>
+        <p>$15,000</p>
+      </div>
+    </div>
+
+    <h1>Peaje Popayán - El Tambo</h1>
+    <table class="tabla-resultados">
+      <tr>
+        <td><label for="txtAutos">Automóviles:</label></td>
+        <td><input type="text" id="txtAutos" value="0" readonly></td>
+      </tr>
+      <tr>
+        <td><label for="txtBuses">Buses:</label></td>
+        <td><input type="text" id="txtBuses" value="0" readonly></td>
+      </tr>
+      <tr>
+        <td><label for="txtCamiones">Camiones:</label></td>
+        <td><input type="text" id="txtCamiones" value="0" readonly></td>
+      </tr>
+      <tr>
+        <td><label for="txtTotal">Total Recaudado:</label></td>
+        <td><input type="text" id="txtTotal" value="$0" readonly></td>
+      </tr>
+    </table>
+
+    <!-- Botones -->
+    <div class="botones">
+      <button id="abrirPeaje">Abrir Peaje</button>
+      <button id="cerrarPeaje" disabled>Cerrar Peaje</button>
+    </div>
+  </div>
+
+  <script type="module" src="./Js/main.js"></script>
+</body>
+</html>
